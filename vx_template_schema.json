@@ -1,0 +1,15 @@
+{
+  "schemaver" : 1,
+
+  "name": "VxTemplate",
+  "description": "The recommended template for use with the VxToolkit.",
+  "version" : "1.0.0",
+  "thumbnail": "thumbnail.png",
+
+  "author" : "snowyy_dev",
+
+  "paths" : {
+    "configuration" : "src/config",
+    "arenas" : "src/config/arenas"
+  }
+}
